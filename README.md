@@ -15,10 +15,34 @@ Run: php index.php
 
 Program output
 
-bool(true)
-bool(false)
-91.5
-A
+1101234 rejected: Invalid student ID
+1101234A rejected: Invalid student ID
+Name: 'Ama Mensah'
+Average with no scores: 0.0
+Add DCIT 201: true
+Add MATH 223: true
+Add STAT 111: true
+Score 101: false
+Score -1: false
+Duplicate course: false
+Bad course code: false
+DCIT 201 score: 85.5
+Course count: 3
+Average: 74.83
+Grade DCIT 201: 'A'
+Grade MATH 223: 'B+'
+Grade STAT 111: 'C'
+Grade UGRC 110: 'N/A'
+Grade for 80: 'A'
+Grade for 79.5: 'B+'
+Grade for 45: 'E'
+Grade for 44: 'F'
+Grade for 0: 'F'
+Grade for 100: 'A'
+Empty name rejected: Name cannot be empty
+Error: Cannot access private property StudentRecord::$scores
+Error: Cannot modify readonly property StudentRecord::$studentId
+ID is still: '11012345'
 
 Written answer
 
