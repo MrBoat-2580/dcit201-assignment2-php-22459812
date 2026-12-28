@@ -5,5 +5,13 @@ declare(strict_types=1);
 
 require_once __DIR__ . "/StudentRecord.php";
 
-// Write your own test: create a record, add valid and invalid scores,
-// print the average and grades, and catch errors for the protected fields.
+$student=new StudentRecord("11379812","Clement");
+var_dump($student-> addScore("DCIT 201",88));
+
+var_dump($student -> addScore("DCIT 201", 209));
+
+$student->addScore("DCIT 203",95);
+
+echo$student->getAverage(), PHP_EOL;
+
+echo $student->getGrade("DCIT 203"), PHP_EOL;
